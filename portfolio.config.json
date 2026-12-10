@@ -61,7 +61,7 @@
   },
   "about": {
     "text": [
-      "Hello, I'm Audibert, a software engineer with experience in web development, cloud computing, and software architecture. I've a discord community with 23k+ members ([@servidordosprogramadores](https://discord.gg/programador){#5865F2}) and a YouTube channel ([@audibert](https://www.youtube.com/@audibert){#FF0033}) where I share funny tech content."
+      "Hello, I'm Audibert, a software engineer with experience in web development, cloud computing, and software architecture. I founded a discord community with 25k+ members ([@servidordosprogramadores](https://discord.gg/programador){#5865F2}) and have a YouTube channel ([@audibert](https://www.youtube.com/@audibert){#FF0033}) where I share funny tech content."
     ]
   },
   "workExperience": [
@@ -79,10 +79,11 @@
         "AWS"
       ],
       "bullets": [
-        "Built an end-to-end headcount governance platform covering 1,500+ employees across all departments of a bank division, where managers review and justify every hire, transfer and exit against approved headcount limits.",
-        "Owned the full AWS architecture, implementing 10 Lambda functions with ECS, IAM, Athena, S3 and RDS, behind a Python/Streamlit frontend handling sensitive HR data",
-        "Implemented unit and integration test suites and a formal change-control process, keeping the platform stable across continuous releases over an 8-month build.",
-        "Partnered with the product owner in recurring refinement sessions, translating business pain points from directorate managers into a prioritized technical backlog."
+        "Supported teams in modernizing internal platforms by building micro-frontends in Angular, making applications more modular and scalable",
+        "Built an internal end-to-end product with impact across an entire business division, from architecture and technical decisions to alignment with business stakeholders",
+        "Built the full infrastructure on AWS (ECS, Lambda, Athena, S3, RDS, IAM, VPC) with a Python/Streamlit frontend, ensuring a scalable and secure delivery",
+        "Eliminated more than 90 hours of manual work per month and fully modernized an entire business workflow, increasing team efficiency and productivity",
+        "Led 3 interns throughout the project, coordinating technical deliveries and business alignment"
       ]
     }
   ],
